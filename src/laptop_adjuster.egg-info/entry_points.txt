@@ -1,0 +1,5 @@
+[console_scripts]
+laptop-adjuster = laptop_adjuster.app:main
+laptop-adjuster-arduino-jog = laptop_adjuster.arduino_jog:main
+laptop-adjuster-arduino-test = laptop_adjuster.arduino_test:main
+laptop-adjuster-testbench = laptop_adjuster.testbench_perception_ui:main

@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: laptop-adjuster
+Version: 0.1.0
+Summary: Camera-based laptop eye-line height adjuster prototype
+Requires-Python: >=3.10
+Requires-Dist: opencv-python>=4.8.0
+Requires-Dist: mediapipe==0.10.21
+Requires-Dist: numpy<2
+Requires-Dist: pyserial>=3.5

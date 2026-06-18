@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "laptop-adjuster"
+version = "0.1.0"
+description = "Camera-based laptop eye-line height adjuster prototype"
+requires-python = ">=3.10"
+dependencies = [
+    "opencv-python>=4.8.0",
+    "mediapipe==0.10.21",
+    "numpy<2",
+    "pyserial>=3.5",
+]
+
+[project.scripts]
+laptop-adjuster = "laptop_adjuster.app:main"
+laptop-adjuster-testbench = "laptop_adjuster.testbench_perception_ui:main"
+laptop-adjuster-arduino-test = "laptop_adjuster.arduino_test:main"
+laptop-adjuster-arduino-jog = "laptop_adjuster.arduino_jog:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
